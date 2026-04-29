@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolo de Exploração Estelar - v4.2</title>
+</head>
+<body>
+
+    <header>
+        <h1>CONSOLE DE NAVEGAÇÃO DEEP-SPACE</h1>
+        <p>Status do Sistema: <strong>Operacional</strong></p>
+        <nav>
+            <ul>
+                <li><a href="#setor-mapas">Mapas Estelares</a></li>
+                <li><a href="#setor-comunicacao">Logs de Transmissão</a></li>
+                <li><a href="#setor-energia">Núcleo de Energia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="setor-mapas">
+            <h2>Setor de Mapeamento: Quadrante Delta</h2>
+            <p>Abaixo estão os corpos celestes detectados na última varredura de longo alcance:</p>
+            
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Designação</th>
+                        <th>Tipo</th>
+                        <th>Distância (Anos-luz)</th>
+                        <th>Habitabilidade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nova-X9</td>
+                        <td>Gigante Vermelha</td>
+                        <td>452</td>
+                        <td>0%</td>
+                    </tr>
+                    <tr>
+                        <td>Gaia-Prime</td>
+                        <td>Classe M</td>
+                        <td>12</td>
+                        <td>94%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="setor-comunicacao">
+            <h2>Logs de Transmissão Recentes</h2>
+            <blockquote>
+                "A curiosidade é o motor que nos leva além do horizonte de eventos." 
+                <cite>— Comandante de Frota Anônimo</cite>
+            </blockquote>
+            
+            <details>
+                <summary>Ver Transmissão Criptografada</summary>
+                <p><em>Mensagem:</em> O combustível de dobra está em níveis críticos, mas a vista de Andrômeda compensa o risco.</p>
+            </details>
+        </section>
+
+        <section id="setor-energia">
+            <h2>Interface de Comando do Núcleo</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Ajuste de Propulsão</legend>
+                    
+                    <label for="piloto">Identificação do Piloto:</label>
+                    <input type="text" id="piloto" name="piloto" placeholder="Ex: Star-Lord" required>
+                    
+                    <br><br>
+
+                    <label for="dobra">Nível de Dobra Espacial:</label>
+                    <input type="range" id="dobra" name="dobra" min="1" max="10">
+                    
+                    <br><br>
+
+                    <label for="combustivel">Tipo de Combustível:</label>
+                    <select id="combustivel" name="combustivel">
+                        <option value="antimateria">Antimatéria</option>
+                        <option value="plasma">Plasma Iônico</option>
+                        <option value="solar">Velas Solares</option>
+                    </select>
+
+                    <br><br>
+
+                    <button type="submit">Iniciar Salto Hiperespacial</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 - Corporação Intergaláctica de Exploração. Todos os direitos reservados aos viajantes do tempo.</p>
+        <address>
+            Estação Espacial Alpha, Órbita de Saturno, Sistema Solar.
+        </address>
+    </footer>
+
+</body>
+</html>
